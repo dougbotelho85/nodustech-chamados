@@ -1,2 +1,2 @@
 # nodustech-chamados
-Sistema de chamados NoDuTech
+Sistema de chamados NoDusTech
